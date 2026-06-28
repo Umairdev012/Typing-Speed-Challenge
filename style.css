@@ -1,0 +1,145 @@
+/* =========================
+   Base Setup
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#e0f2fe,#f5f3ff,#ecfccb);
+    padding:20px;
+}
+
+/* =========================
+   Container
+========================= */
+
+.container{
+    width:100%;
+    max-width:700px;
+}
+
+/* =========================
+   Card
+========================= */
+
+.card{
+    background:#fff;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.1);
+    text-align:center;
+    animation:fade 0.4s ease;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* =========================
+   Header
+========================= */
+
+h1{
+    margin-bottom:8px;
+    color:#1f2937;
+}
+
+p{
+    color:#6b7280;
+    margin-bottom:20px;
+}
+
+/* =========================
+   Stats
+========================= */
+
+.stats{
+    display:flex;
+    justify-content:space-around;
+    margin-bottom:20px;
+    font-weight:600;
+    color:#374151;
+}
+
+/* =========================
+   Quote Box
+========================= */
+
+.quote-box{
+    background:#f8fafc;
+    padding:20px;
+    border-radius:14px;
+    margin-bottom:20px;
+    border:2px dashed #cbd5e1;
+}
+
+.quote-box p{
+    font-size:16px;
+    color:#334155;
+}
+
+/* =========================
+   Textarea
+========================= */
+
+textarea{
+    width:100%;
+    height:120px;
+    border-radius:14px;
+    border:2px solid #e5e7eb;
+    padding:15px;
+    font-size:15px;
+    outline:none;
+    resize:none;
+}
+
+textarea:focus{
+    border-color:#6366f1;
+}
+
+/* =========================
+   Buttons
+========================= */
+
+.buttons{
+    margin-top:15px;
+    display:flex;
+    gap:10px;
+    justify-content:center;
+}
+
+button{
+    border:none;
+    padding:12px 18px;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.3s;
+    background:#eef2ff;
+    color:#4f46e5;
+}
+
+button:hover{
+    transform:translateY(-3px);
+}
+
+.primary{
+    background:linear-gradient(135deg,#6366f1,#4f46e5);
+    color:#fff;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test Game</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>⌨️ Typing Speed Test</h1>
+        <p>Type the text below as fast and accurate as you can</p>
+
+        <div class="stats">
+            <div>⏱ Time: <span id="time">60</span>s</div>
+            <div>⚡ WPM: <span id="wpm">0</span></div>
+            <div>🎯 Accuracy: <span id="accuracy">100</span>%</div>
+        </div>
+
+        <div class="quote-box">
+            <p id="quote">Click start to begin the test...</p>
+        </div>
+
+        <textarea id="input" placeholder="Start typing here..." disabled></textarea>
+
+        <div class="buttons">
+
+            <button id="startBtn" class="primary">
+                <i class="fa-solid fa-play"></i>
+                Start Test
+            </button>
+
+            <button id="resetBtn">
+                <i class="fa-solid fa-rotate"></i>
+                Reset
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
